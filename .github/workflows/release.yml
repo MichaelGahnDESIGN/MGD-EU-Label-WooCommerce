@@ -1,0 +1,21 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Prüfen und packen
+        run: |
+          find src tests -name '*.php' -print0 | xargs -0 -n1 php -l
+          php -l mgd-eu-label-woocommerce.php
+          php -d zend.assertions=1 -d assert.exception=1 tests/run.php
+          bash scripts/build-release.sh "$(printf '%s' "$GITHUB_REF_NAME" | cut -c2-)"
+      - name: Release veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip dist/*.sha256 --verify-tag --title "MGD EU Label für WooCommerce $GITHUB_REF_NAME" --generate-notes
