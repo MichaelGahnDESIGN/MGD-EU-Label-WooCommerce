@@ -17,3 +17,10 @@ Die Originalgrafik liegt im Plugin-Paket. Für den Anhang wird keine externe URL
 `php tests/run.php` prüft mit synthetischen WooCommerce-Objekten die beiden Bestätigungsarten, fremde Mails, Sprachen und vorhandene Anhänge. Der Test sendet keine E-Mail und legt keine Bestellung an.
 
 [EU-Originaldateien und Hinweise](https://commission.europa.eu/publications/practical-guidelines-and-high-resolution-vector-files-eu-notice-and-label-product-guarantees_en)
+
+
+## Lizenzvertrag und Dienste (Entwurf)
+
+Lizenz: GPL-2.0-or-later, siehe `LICENSE`. Hinweise zu Marke, Namensnennung und dem offiziellen Update-Service: `MGD-HINWEISE.md`. Updates und Support gibt es optional über ein Konto auf https://theme.michael-gahn.de (Bedingungen: /nutzungsbedingungen, ab Veröffentlichung). Ohne Konto läuft das Produkt weiter.
+
+_Entwurf, anwaltlich zu prüfen._
