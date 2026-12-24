@@ -2,7 +2,7 @@
 /**
  * Plugin Name: MGD EU Label für WooCommerce
  * Description: Ergänzt WooCommerce-Bestellbestätigungen um den offiziellen EU-Gewährleistungshinweis als PDF.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 6.5
  * Requires PHP: 8.0
  * Requires Plugins: woocommerce
