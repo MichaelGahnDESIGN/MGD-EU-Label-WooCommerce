@@ -19,8 +19,8 @@ Die Originalgrafik liegt im Plugin-Paket. Für den Anhang wird keine externe URL
 [EU-Originaldateien und Hinweise](https://commission.europa.eu/publications/practical-guidelines-and-high-resolution-vector-files-eu-notice-and-label-product-guarantees_en)
 
 
-## Lizenzvertrag und Dienste (Entwurf)
+## Lizenzvertrag und Dienste
 
-Lizenz: GPL-2.0-or-later, siehe `LICENSE`. Hinweise zu Marke, Namensnennung und dem offiziellen Update-Service: `MGD-HINWEISE.md`. Updates und Support gibt es optional über ein Konto auf https://theme.michael-gahn.de (Bedingungen: /nutzungsbedingungen, ab Veröffentlichung). Ohne Konto läuft das Produkt weiter.
+Lizenz: GPL-2.0-or-later, siehe `LICENSE`. Hinweise zu Marke, Namensnennung und dem offiziellen Update-Service: `MGD-HINWEISE.md`. Updates und Support gibt es optional über ein Konto auf https://theme.michael-gahn.de (Bedingungen: /nutzungsbedingungen). Ohne Konto läuft das Produkt weiter.
 
-_Entwurf, anwaltlich zu prüfen._
+_Keine Rechtsberatung._
